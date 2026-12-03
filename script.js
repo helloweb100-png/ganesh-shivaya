@@ -6,7 +6,7 @@
 
 /* ---------- WhatsApp: UNA sola constante ---------- */
 const WHATSAPP = '525546377907'; // formato wa.me: 52 + 10 dígitos. Si queda vacío, los botones de WhatsApp se ocultan.
-const MSG_GENERAL = 'Hola Ganesh Shivaya 👋 Vi su página y me encantaría conocer su ropa de la India. ¿Me ayudan a elegir?';
+const MSG_GENERAL = 'Hola Ganeshivaya 👋 Vi su página y me encantaría conocer su ropa de la India. ¿Me ayudan a elegir?';
 const wa = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto || MSG_GENERAL)}` : '#contacto');
 
 (function () {
@@ -461,7 +461,7 @@ const wa = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURICom
       if (animate && !reduce) { im.classList.remove('is-new'); void im.offsetWidth; im.classList.add('is-new'); }
       if (modelEl) modelEl.textContent = `Modelo ${MODELS[i]}`;
       $$('button', thumbs).forEach((b) => b.classList.toggle('on', Number(b.dataset.i) === i));
-      if (cta) { const btn = btns.find((b) => b.dataset.c === curC); cta.dataset.wa = `Hola Ganesh Shivaya, quiero este color: ${btn ? btn.dataset.name : ''}. Me gustó el modelo ${MODELS[i]}. ¿Me ayudan con talla y precio?`; if (WHATSAPP) cta.href = wa(cta.dataset.wa); }
+      if (cta) { const btn = btns.find((b) => b.dataset.c === curC); cta.dataset.wa = `Hola Ganeshivaya, quiero este color: ${btn ? btn.dataset.name : ''}. Me gustó el modelo ${MODELS[i]}. ¿Me ayudan con talla y precio?`; if (WHATSAPP) cta.href = wa(cta.dataset.wa); }
     }
     function setColor(c, animate) {
       curC = c;
@@ -615,7 +615,7 @@ const wa = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURICom
         let texto = `Hola, soy ${nombre}. Me interesa: ${interes}.`;
         if (talla) texto += ` Mi talla: ${talla}.`;
         if (msg) texto += ` ${msg}`;
-        texto += ' Los vi en su página de Ganesh Shivaya.';
+        texto += ' Los vi en su página de Ganeshivaya.';
         const note = $('#formNote');
         if (!WHATSAPP) { if (note) note.textContent = 'Por ahora escríbenos por Instagram o correo.'; return; }
         const a = document.createElement('a');
