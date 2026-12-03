@@ -6,7 +6,7 @@
 
 /* ---------- WhatsApp: UNA sola constante ---------- */
 const WHATSAPP = '525546377907'; // formato wa.me: 52 + 10 dígitos. Si queda vacío, los botones de WhatsApp se ocultan.
-const MSG_GENERAL = 'Hola Ganeshivaya 👋 Vi su página y me encantaría conocer su ropa de la India. ¿Me ayudan a elegir?';
+const MSG_GENERAL = 'Hola Ganeshivaya 👋 Vi su página y me encantaría conocer sus prendas de la India. ¿Me ayudan a elegir?';
 const wa = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(texto || MSG_GENERAL)}` : '#contacto');
 
 (function () {
