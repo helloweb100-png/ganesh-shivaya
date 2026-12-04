@@ -449,8 +449,8 @@ const wa = (texto) => (WHATSAPP ? `https://wa.me/${WHATSAPP}?text=${encodeURICom
     const sec = $('#colores');
     if (!sec) return;
     const imgs = $$('.cimg', sec);
-    const GROUPS = { azul: [0, 1], indigo: [2, 3], turquesa: [4], arena: [5], marfil: [6] };
-    const MODELS = ['Mayuri', 'Sagar', 'Raatri', 'Nila', 'Pushpa', 'Kesari', 'Chandni'];
+    const GROUPS = { azul: [0, 1], indigo: [2, 3], turquesa: [4], arena: [5], marfil: [6], rojo: [7, 8] };
+    const MODELS = ['Mayuri', 'Sagar', 'Raatri', 'Nila', 'Pushpa', 'Kesari', 'Chandni', 'Lakshmi', 'Meera'];
     const btns = $$('.sw-btn', sec);
     const nameEl = $('#colName'), modelEl = $('#colModel'), thumbs = $('#thumbs'), cta = $('#colCta');
     let z = 2, curC = 'azul', curImg = 0, touched = false, visible = false;
